@@ -1,0 +1,6 @@
+@FinalProjectAPI_WyattGriffith_HostAddress = http://localhost:5138
+
+GET {{FinalProjectAPI_WyattGriffith_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
