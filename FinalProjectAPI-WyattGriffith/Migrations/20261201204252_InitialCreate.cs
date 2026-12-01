@@ -14,7 +14,8 @@ namespace FinalProjectAPI_WyattGriffith.Migrations
                 name: "videogameinfo",
                 columns: table => new
                 {
-                    Id = table.Column<string>(type: "nvarchar(450)", nullable: false),
+                    Id = table.Column<int>(type: "int", nullable: false)
+                        .Annotation("SqlServer:Identity", "1, 1"),
                     Title = table.Column<string>(type: "nvarchar(max)", nullable: false),
                     Genre = table.Column<string>(type: "nvarchar(max)", nullable: false),
                     Platform = table.Column<string>(type: "nvarchar(max)", nullable: false),
@@ -46,7 +47,7 @@ namespace FinalProjectAPI_WyattGriffith.Migrations
             migrationBuilder.InsertData(
                 table: "videogameinfo",
                 columns: new[] { "Id", "Developer", "Genre", "Platform", "ReleaseYear", "Title" },
-                values: new object[] { "1", "Nintendo EPD", "Action-adventure", "Nintendo Switch", 2017, "The Legend of Zelda: Breath of the Wild" });
+                values: new object[] { 1, "Nintendo EPD", "Action-adventure", "Nintendo Switch", 2017, "The Legend of Zelda: Breath of the Wild" });
 
             migrationBuilder.InsertData(
                 table: "wyattinfo",

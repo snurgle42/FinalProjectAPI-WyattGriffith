@@ -27,7 +27,7 @@ namespace FinalProjectAPI_WyattGriffith.Data
             );
             modelBuilder.Entity<videogameinfo>().HasData(new videogameinfo()
             {
-                Id = "1",
+                Id = 1,
                 Title = "The Legend of Zelda: Breath of the Wild",
                 Genre = "Action-adventure",
                 Platform = "Nintendo Switch",

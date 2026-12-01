@@ -36,5 +36,27 @@ namespace FinalProjectAPI_WyattGriffith.Controllers
             _context.SaveChanges();
             return Ok(info);
         }
+        [HttpDelete("{id}")]
+        public IActionResult Delete(int id)
+        {
+            var wyattinfo = _context.wyattinfo.Find(id);
+            if (wyattinfo == null)
+            {
+                return NotFound();
+            }
+            _context.wyattinfo.Remove(wyattinfo);
+            _context.SaveChanges();
+            return Ok(wyattinfo);
+        }
+        [HttpPut]
+        public IActionResult Put(wyattinfo info)
+        {
+            _context.wyattinfo.Update(info);
+            _context.SaveChanges();
+
+            return Ok(info);
+        }
+
+
     }
 }

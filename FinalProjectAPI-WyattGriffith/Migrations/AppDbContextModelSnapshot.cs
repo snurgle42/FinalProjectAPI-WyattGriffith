@@ -23,8 +23,11 @@ namespace FinalProjectAPI_WyattGriffith.Migrations
 
             modelBuilder.Entity("FinalProjectAPI_WyattGriffith.Models.videogameinfo", b =>
                 {
-                    b.Property<string>("Id")
-                        .HasColumnType("nvarchar(450)");
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
                     b.Property<string>("Developer")
                         .IsRequired()
@@ -52,7 +55,7 @@ namespace FinalProjectAPI_WyattGriffith.Migrations
                     b.HasData(
                         new
                         {
-                            Id = "1",
+                            Id = 1,
                             Developer = "Nintendo EPD",
                             Genre = "Action-adventure",
                             Platform = "Nintendo Switch",
